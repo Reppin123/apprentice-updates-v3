@@ -1,8 +1,8 @@
-version: 0.3.39
+version: 0.3.44
 files:
-  - url: https://github.com/Reppin123/apprentice-updates-v3/releases/download/v0.3.39/Apprentice-Setup-0.3.39.exe
-    sha512: 6kLb4j0a0zN6qx+srla1fb1QzvCjCRwsVjymrJgJu9qsmXV/UvTDTl9S7szdOOUjJTm7yKCHpz701c2zbAQiyQ==
-    size: 520384912
-path: https://github.com/Reppin123/apprentice-updates-v3/releases/download/v0.3.39/Apprentice-Setup-0.3.39.exe
-sha512: 6kLb4j0a0zN6qx+srla1fb1QzvCjCRwsVjymrJgJu9qsmXV/UvTDTl9S7szdOOUjJTm7yKCHpz701c2zbAQiyQ==
-releaseDate: '2026-11-05T02:50:07.589Z'
+  - url: https://github.com/Reppin123/apprentice-updates-v3/releases/download/v0.3.44/Apprentice-Setup-0.3.44.exe
+    sha512: 7TAFzxGqIoqEmLfOQM5N60uiQ3cLTXh7XdgJRFi15lGwtSl8DrtLHS1h2ka+RFYZSL6SQl/J3cVkzaqYb4Zhzw==
+    size: 540899192
+path: https://github.com/Reppin123/apprentice-updates-v3/releases/download/v0.3.44/Apprentice-Setup-0.3.44.exe
+sha512: 7TAFzxGqIoqEmLfOQM5N60uiQ3cLTXh7XdgJRFi15lGwtSl8DrtLHS1h2ka+RFYZSL6SQl/J3cVkzaqYb4Zhzw==
+releaseDate: '2026-11-17T00:54:17.343Z'
