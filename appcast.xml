@@ -8,6 +8,18 @@
     <description>Auto-update feed for the Apprentice F&amp;F v0.3+ beta (v5 perception pipeline). Separate from the 0.2.x apprentice-updates feed so 0.2.1 clients never cross-update.</description>
     <language>en</language>
     <item>
+        <title>Apprentice 0.3.48</title>
+        <pubDate>Thu, 03 Dec 2026 05:54:27 +0000</pubDate>
+        <sparkle:version>0.3.48</sparkle:version>
+        <sparkle:shortVersionString>0.3.48</sparkle:shortVersionString>
+        <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+        <enclosure
+            url="https://github.com/Reppin123/apprentice-updates-v3/releases/download/v0.3.48/Apprentice-0.3.48.zip"
+            length="573569553"
+            type="application/octet-stream"
+            sparkle:edSignature="zuaZgB2M3MXw8is/3xNOFGLUyJjO+IVy1WrCeHWcADFIe/5VEV/011mFOAc/AVAsAJVgAWoEYX6f56h1FY2/BA==" />
+    </item>
+    <item>
         <title>Apprentice 0.3.47</title>
         <pubDate>Wed, 02 Dec 2026 08:49:44 +0000</pubDate>
         <sparkle:version>0.3.47</sparkle:version>
